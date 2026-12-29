@@ -12,3 +12,7 @@ label{margin-right:12px;display:inline-block}select,input{font:inherit;backgroun
 @media(max-width:760px){main{display:block}figure{height:66vh;background:var(--bg);z-index:2}svg{max-height:40vh}label{font-size:14px}.step{min-height:70vh}}
 .step label{margin-top:8px}
 #mapa-step{min-height:110vh}
+@media(max-width:760px){
+ main{display:flex;flex-direction:column}
+ figure{order:-1}
+}
