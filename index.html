@@ -1,0 +1,27 @@
+<!doctype html><html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>¿Es Málaga una excepción? Vivienda en 2021</title>
+<link href="https://fonts.googleapis.com/css2?family=Source+Serif+4:wght@600&family=Source+Sans+3:wght@400;700&display=swap" rel="stylesheet">
+<script src="https://cdnjs.cloudflare.com/ajax/libs/d3/7.9.0/d3.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/topojson-client@3.1.0/dist/topojson-client.min.js"></script>
+<link rel="stylesheet" href="styles.css"></head><body>
+<header><h1>¿Es Málaga una excepción en la crisis de la vivienda?</h1><p>Turismo, alquiler, viviendas no principales y renta en 2021: diez municipios por provincia, más Ceuta y Melilla. Desplazar hacia abajo para seguir la historia.</p><p><b>Hipótesis:</b> los municipios con más vivienda turística y no principal tienen alquileres más altos, sobre todo donde hay más población con renta baja. Es una asociación, no una causa.</p><p>Pensado para la ciudadanía y para técnicos e investigadores municipales.</p></header>
+<main><div>
+<section class="step"><h2>El alquiler es alto</h2><p>Cada punto es un municipio. Málaga está en <b id="t1"></b></p></section>
+<section class="step"><h2>Turismo y alquiler van juntos</h2><p id="t2"></p><p>La escala horizontal es de raíz cuadrada para separar los valores pequeños.</p></section>
+<section class="step"><h2>Más casas no principales no significa alquiler más caro</h2><p id="t3"></p></section>
+<section class="step"><h2>El perfil de Málaga</h2><p>Cada barra indica qué porcentaje de los municipios comparados queda por debajo de Málaga. También se puede comparar solo con los grandes municipios.</p></section>
+<section class="step"><h2>Busca tu municipio</h2><p>Escribe un nombre y cambia el eje horizontal. Son asociaciones descriptivas, no relaciones de causa y efecto.</p></section>
+<section class="step" id="mapa-step"><h2>¿Dónde está caro el alquiler?</h2><p>Este mapa recoge la exploración final. Cada punto es un municipio, cuanto más oscuro, mayor es el valor. Los círculos huecos no tienen dato. Usa el mapa para situar Málaga y los municipios comparables en el territorio.</p><label>El mapa muestra <select id="mapa"><option value="alq">alquiler</option><option value="t">viviendas turísticas</option></select></label></section>
+</div>
+<figure><div>
+<label>Comparar con <select id="grp"><option value="0">toda la muestra</option><option value="100000">municipios de más de 100.000 viviendas</option></select></label>
+<label>Vivienda <select id="tipo"><option value="vc">colectiva</option><option value="vu">unifamiliar</option></select></label>
+<label>Renta <select id="inc"><option value="-1">todas</option><option value="0">menos población con renta baja</option><option value="1">intermedia</option><option value="2">más población con renta baja</option></select></label>
+<label>Eje horizontal (exploración) <select id="eje"><option value="t">turismo</option><option value="n">no principales</option></select></label>
+<label>Municipio <input id="q" list="l" placeholder="Málaga"><datalist id="l"></datalist></label>
+</div>
+<svg viewBox="0 0 700 500" role="img" aria-label="Gráfico de municipios, los valores del seleccionado se leen debajo"></svg>
+<div id="leg">Mujeres con menos de 10.000 €:<span class="k" style="background:var(--a)"></span>menos<span class="k" style="background:var(--b)"></span>intermedio<span class="k" style="background:var(--c)"></span>más<span class="k" style="background:var(--m)"></span>seleccionado</div>
+<div id="info" aria-live="polite"></div><details><summary id="ns"></summary><div id="lista" style="max-height:18vh;overflow:auto;font-size:14px"></div></details></figure></main>
+<footer><h2>¿Se cumple la hipótesis?</h2><p>Solo en parte, en vivienda colectiva. El turismo se asocia con alquileres más altos, y más donde hay más renta baja. La vivienda no principal, en cambio, no se asocia con alquileres más altos.</p>Fuentes: INE (viviendas turísticas, agosto de 2021, renta, Censo 2021) y MIVAU, SERPAVI (mediana del alquiler mensual por m²). La muestra no representa a todos los municipios de España. En los gráficos, los municipios sin dato de alquiler no se dibujan (en el mapa aparecen huecos). Coordenadas: Nomenclátor Geográfico de Municipios (IGN/CNIG). Contornos: es-atlas (IGN).</footer>
+<script src="app.js?v=2" defer></script></body></html>

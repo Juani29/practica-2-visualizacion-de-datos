@@ -1,0 +1,14 @@
+:root{color-scheme:light;--bg:#ffffff;--ink:#000000;--dot:#5b7c8a;--m:#c2185b;--a:#2a4a7f;--b:#8f8a7a;--c:#d39b00}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.55 'Source Sans 3',sans-serif}
+h1,h2{font-family:'Source Serif 4',serif;line-height:1.15}h1{font-size:clamp(2rem,5vw,3.6rem);max-width:16ch}
+header,main,footer{max-width:1150px;margin:auto;padding:24px}
+main{display:grid;grid-template-columns:1fr 2fr;gap:28px}
+.step{min-height:80vh;opacity:.4}.step.on{opacity:1}
+figure{position:sticky;top:0;height:100vh;margin:0;display:flex;flex-direction:column;justify-content:center}
+svg{width:100%;height:auto;max-height:75vh;overflow:visible}svg text{fill:var(--ink);font-size:13px}
+label{margin-right:12px;display:inline-block}select,input{font:inherit;background:var(--bg);color:var(--ink);border:1px solid var(--dot);padding:2px}
+#info{min-height:3.2em;margin:6px 0}
+.k{display:inline-block;width:10px;height:10px;border-radius:5px;margin:0 4px 0 10px}
+@media(max-width:760px){main{display:block}figure{height:66vh;background:var(--bg);z-index:2}svg{max-height:40vh}label{font-size:14px}.step{min-height:70vh}}
+.step label{margin-top:8px}
+#mapa-step{min-height:110vh}
